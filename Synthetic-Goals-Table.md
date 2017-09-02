@@ -1,1 +1,0 @@
-Synthetic Goals Table 
