@@ -12,4 +12,5 @@ The risks present in our models were tabulated and quantified according to this 
 
 The new vocabularies found were tabulated and quantified according to the Vocabularies Table:
 
-[Vocabularies Table PDF] (https://github.com/nemo-ufes/FrameWeb-GRALD/blob/master/Docs/Vocabularies%20Table.pdf)
+[Vocabularies Table PDF](https://github.com/nemo-ufes/FrameWeb-GRALD/blob/master/Docs/Vocabularies%20Table.pdf)
+
