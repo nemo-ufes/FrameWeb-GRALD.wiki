@@ -122,7 +122,7 @@ This is a work in progress. Further goals, tasks, resources, qualities and risks
 	
 
 	
-## Risk Events -  Vocabulary Adoption_
+## Risk Events -  Vocabulary Adoption
 	
 * No proper documentation available or sufficient: this risk event impacts the goal _Use documented and self-descriptive vocabularies_, because the documentation is very important for the choose of vocabularies, helps to understand classes properties and relationships.
 	
@@ -138,7 +138,7 @@ This is a work in progress. Further goals, tasks, resources, qualities and risks
 	
 
 	
-## Risk Events -  Data Publication_
+## Risk Events -  Data Publication
 	
 * URI in accordance to the best practices is not provided: this risk event impacts the goal _Use Cool URI_, because the URI in not compliant with best practices.
 	
